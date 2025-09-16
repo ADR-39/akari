@@ -17,6 +17,10 @@ This project implements a solver for the Akari puzzle in Prolog. Akari, also kno
 3.  **No Light Conflicts:** Lights cannot illuminate each other; that is, no two lights can be placed in cells that can see each other.
 4.  **Wall Numbers:** Some cells contain walls with numbers. The number on a wall indicates how many lights must be placed in the cells adjacent to that wall.
 
+## Demo
+
+![Akari Solver Demo](demo.gif)
+
 ## Usage
 
 1.  **Define the Puzzle:** Represent the Akari puzzle using Prolog facts in the `akari.pl` file.
